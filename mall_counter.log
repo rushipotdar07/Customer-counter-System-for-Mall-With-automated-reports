@@ -1,0 +1,31 @@
+2025-07-12 17:08:35,803 - INFO - Database initialized successfully
+2025-07-12 17:08:35,885 - INFO - Database initialized successfully
+2025-07-12 17:08:35,919 - INFO - YOLO model loaded successfully
+2025-07-12 17:08:35,931 - INFO - Starting Mall Counter Application...
+2025-07-12 17:08:51,449 - INFO - Camera 0 (Main Entrance) started successfully
+2025-07-12 17:09:10,037 - INFO - Camera 0 (Main Entrance) started successfully
+2025-07-12 17:09:11,728 - INFO - Camera 0 (Main Entrance) started successfully
+2025-07-12 17:09:12,803 - INFO - Camera 0 (Main Entrance) stopped
+2025-07-12 17:09:14,500 - INFO - Camera 0 (Main Entrance) started successfully
+2025-07-12 17:09:41,731 - INFO - Camera 0 (Main Entrance) stopped
+2025-07-12 17:09:44,670 - INFO - Camera 0 (Main Entrance) stopped
+2025-07-12 17:09:48,620 - INFO - Shutting down application...
+2025-07-12 17:09:48,644 - INFO - Camera 0 (Main Entrance) stopped
+2025-07-12 17:09:48,672 - INFO - Application shutdown complete
+2025-07-14 10:07:20,374 - INFO - Database initialized successfully
+2025-07-14 10:07:21,208 - INFO - Database initialized successfully
+2025-07-14 10:07:21,302 - INFO - YOLO model loaded successfully
+2025-07-14 10:07:21,322 - INFO - Starting Mall Counter Application...
+2025-07-14 10:07:25,007 - INFO - Camera 0 (Main Entrance) started successfully
+2025-07-14 10:07:42,851 - INFO - Camera 0 (Main Entrance) stopped
+2025-07-14 10:07:44,524 - INFO - Shutting down application...
+2025-07-14 10:07:44,528 - INFO - Camera 0 (Main Entrance) stopped
+2025-07-14 10:07:44,577 - INFO - Application shutdown complete
+2025-09-18 19:45:04,976 - INFO - Database initialized successfully
+2025-09-18 19:45:05,717 - INFO - Database initialized successfully
+2025-09-18 19:45:05,792 - INFO - YOLO model loaded successfully
+2025-09-18 19:45:05,807 - INFO - Starting Mall Counter Application...
+2025-09-18 19:45:08,909 - INFO - Camera 0 (Main Entrance) started successfully
+2025-09-18 19:45:22,630 - INFO - Shutting down application...
+2025-09-18 19:45:23,073 - INFO - Camera 0 (Main Entrance) stopped
+2025-09-18 19:45:23,121 - INFO - Application shutdown complete

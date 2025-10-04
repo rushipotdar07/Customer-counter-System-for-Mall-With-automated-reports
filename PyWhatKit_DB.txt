@@ -1,0 +1,250 @@
+Date: 9/7/2025
+Time: 20:45
+Phone Number: +919156034155
+Message: Hourly Entry Count at 08:45 PM: 1 people
+--------------------
+Date: 9/7/2025
+Time: 20:48
+Phone Number: +919156034155
+Message: Hourly Entry Count at 08:48 PM: 1 people
+--------------------
+Date: 9/7/2025
+Time: 21:0
+Phone Number: +919156034155
+Message: 🏬 Mall Customer Count📅 2025-07-09⏰ 21:00-22:00👥 0 people detected
+--------------------
+Date: 9/7/2025
+Time: 21:2
+Phone Number: +919156034155
+Message: ❌ Error generating daily summary for 2025-07-09
+--------------------
+Date: 10/7/2025
+Time: 8:30
+Phone Number: +919156034155
+Message: 🧪 Test message from Mall Counter System📅 2025-07-10 08:30:14✅ System is working!
+--------------------
+Date: 10/7/2025
+Time: 8:32
+Phone Number: +919156034155
+Message: 🧪 Test message from Mall Counter System📅 2025-07-10 08:32:26✅ System is working!
+--------------------
+Date: 10/7/2025
+Time: 8:37
+Phone Number: +919075853620
+Message: 🧪 Test message from Mall Counter System📅 2025-07-10 08:37:11✅ System is working!
+--------------------
+Date: 10/7/2025
+Time: 10:15
+Phone Number: +919075853620
+Message: 🏬 Mall Customer Report📅 2025-07-10⏰ 09:00-10:00👥 0 people detected
+--------------------
+Date: 10/7/2025
+Time: 10:16
+Phone Number: +919075853620
+Message: 🧪 Test message from Mall Counter System📅 2025-07-10 10:16:09✅ System is working!
+--------------------
+Date: 11/7/2025
+Time: 12:10
+Phone Number: +919075853620
+Message: 🧪 Test message from Mall Counter System📅 2025-07-11 12:10:06✅ System is working!
+--------------------
+Date: 12/7/2025
+Time: 15:33
+Phone Number: +919075853620
+Message: 🧪 Test message from Mall Counter System📅 2025-07-12 15:33:04✅ System is working!
+--------------------
+Date: 12/7/2025
+Time: 15:33
+Phone Number: +919075853620
+Message: 🧪 Test message from Mall Counter System📅 2025-07-12 15:33:35✅ System is working!
+--------------------
+Date: 12/7/2025
+Time: 15:39
+Phone Number: +919075853620
+Message: 🧪 Test message from Mall Counter System📅 2025-07-12 15:39:43✅ System is working!
+--------------------
+Date: 12/7/2025
+Time: 15:44
+Phone Number: +919075853620
+Message: 🧪 Test message from Mall Counter System📅 2025-07-12 15:43:41✅ System is working!
+--------------------
+Date: 12/7/2025
+Time: 16:5
+Phone Number: +919075853620
+Message: 🏬 Mall Customer Report📅 2025-07-12⏰ 15:00-16:00👥 0 people detected
+--------------------
+Date: 12/7/2025
+Time: 16:18
+Phone Number: +919075853620
+Message: 🧪 Test message from Mall Counter System📅 2025-07-12 16:18:24✅ System is working!
+--------------------
+Date: 12/7/2025
+Time: 16:19
+Phone Number: +919156034155
+Message: 🧪 Test message from Mall Counter System📅 2025-07-12 16:19:31✅ System is working!
+--------------------
+Date: 12/7/2025
+Time: 16:29
+Phone Number: +919156034155
+Message: 🧪 Test message from Mall Counter System📅 2025-07-12 16:29:32✅ System is working!
+--------------------
+Date: 12/7/2025
+Time: 17:5
+Phone Number: +919156034155
+Message: 🏬 Mall Customer Report📅 2025-07-12⏰ 16:00-17:00👥 27 people detected
+--------------------
+Date: 12/7/2025
+Time: 18:5
+Phone Number: +919156034155
+Message: 🏬 Mall Customer Report📅 2025-07-12⏰ 17:00-18:00👥 220 people detected
+--------------------
+Date: 12/7/2025
+Time: 18:14
+Phone Number: +919156034155
+Message: 🧪 Test message from Mall Counter System📅 2025-07-12 18:13:56✅ System is working!
+--------------------
+Date: 12/7/2025
+Time: 19:38
+Phone Number: +919156034155
+Message: 🏬 Mall Customer Report📅 2025-07-12⏰ 18:00-19:00👥 28 people detected
+--------------------
+Date: 12/7/2025
+Time: 20:5
+Phone Number: +919156034155
+Message: 🏬 Mall Customer Report📅 2025-07-12⏰ 19:00-20:00👥 12 people detected
+--------------------
+Date: 12/7/2025
+Time: 21:0
+Phone Number: +919156034155
+Message: 📊 Daily Summary (2025-07-12)🔢 Total customers: 406📈 Average per active hour: 101.5⏰ Peak hour: 17:00-18:00📝 Hourly breakdown:17:00-18:00: 220 people18:00-19:00: 28 people19:00-20:00: 12 people20:00-21:00: 146 people
+--------------------
+Date: 12/7/2025
+Time: 21:5
+Phone Number: +919156034155
+Message: 🏬 Mall Customer Report📅 2025-07-12⏰ 20:00-21:00👥 146 people detected
+--------------------
+Date: 12/7/2025
+Time: 22:0
+Phone Number: +919156034155
+Message: 📊 Daily Summary (2025-07-12)🔢 Total customers: 34📈 Average per active hour: 17.0⏰ Peak hour: 21:00-22:00📝 Hourly breakdown:21:00-22:00: 28 people22:00-23:00: 6 people
+--------------------
+Date: 13/7/2025
+Time: 15:23
+Phone Number: +919156034155
+Message: 🧪 Test message from Mall Counter System📅 2025-07-13 15:23:34✅ System is working!
+--------------------
+Date: 14/7/2025
+Time: 9:56
+Phone Number: +919156034155
+Message: 🧪 Test message from Mall Counter System📅 2025-07-14 09:55:56✅ System is working!
+--------------------
+Date: 14/7/2025
+Time: 9:56
+Phone Number: +919156034155
+Message: 🧪 Test message from Mall Counter System📅 2025-07-14 09:56:33✅ System is working!
+--------------------
+Date: 14/7/2025
+Time: 9:57
+Phone Number: +919156034155
+Message: 🧪 Test message from Mall Counter System📅 2025-07-14 09:57:08✅ System is working!
+--------------------
+Date: 14/7/2025
+Time: 9:58
+Phone Number: +919156034155
+Message: 🧪 Test message from Mall Counter System📅 2025-07-14 09:57:43✅ System is working!
+--------------------
+Date: 14/7/2025
+Time: 10:5
+Phone Number: +919156034155
+Message: 🏬 Mall Customer Report📅 2025-07-14⏰ 09:00-10:00👥 27 people detected
+--------------------
+Date: 14/7/2025
+Time: 10:5
+Phone Number: +919156034155
+Message: 🧪 Test message from Mall Counter System📅 2025-07-14 10:05:26✅ System is working!
+--------------------
+Date: 14/7/2025
+Time: 10:5
+Phone Number: +919156034155
+Message: 🧪 Test message from Mall Counter System📅 2025-07-14 10:05:38✅ System is working!
+--------------------
+Date: 14/7/2025
+Time: 10:6
+Phone Number: +919156034155
+Message: 🧪 Test message from Mall Counter System📅 2025-07-14 10:06:00✅ System is working!
+--------------------
+Date: 14/7/2025
+Time: 10:9
+Phone Number: +919156034155
+Message: 🧪 Test message from Mall Counter System📅 2025-07-14 10:08:39✅ System is working!
+--------------------
+Date: 14/7/2025
+Time: 10:9
+Phone Number: +919156034155
+Message: 🧪 Test message from Mall Counter System📅 2025-07-14 10:08:52✅ System is working!
+--------------------
+Date: 14/7/2025
+Time: 10:11
+Phone Number: +919156034155
+Message: 🏬 Mall Customer Report📅 2025-07-14⏰ 09:00-10:00👥 0 people detected
+--------------------
+Date: 14/7/2025
+Time: 10:14
+Phone Number: +919156034155
+Message: 🏬 Mall Customer Report📅 2025-07-14⏰ 09:00-10:00👥 0 people detected
+--------------------
+Date: 14/7/2025
+Time: 10:14
+Phone Number: +919156034155
+Message: 🧪 Test message from Mall Counter System📅 2025-07-14 10:14:38✅ System is working!
+--------------------
+Date: 14/7/2025
+Time: 11:8
+Phone Number: +919156034155
+Message: 🧪 Test message from Mall Counter System📅 2025-07-14 11:08:09✅ System is working!
+--------------------
+Date: 14/7/2025
+Time: 11:11
+Phone Number: +919156034155
+Message: 🏬 Mall Customer Report📅 2025-07-14⏰ 10:00-11:00👥 0 people detected
+--------------------
+Date: 14/7/2025
+Time: 11:12
+Phone Number: +919156034155
+Message: 🧪 Test message from Mall Counter System📅 2025-07-14 11:12:24✅ System is working!
+--------------------
+Date: 14/7/2025
+Time: 12:33
+Phone Number: +919156034155
+Message: 🧪 Test message from Mall Counter System📅 2025-07-14 12:33:05✅ System is working!
+--------------------
+Date: 14/7/2025
+Time: 12:36
+Phone Number: +919156034155
+Message: 🧪 Test message from Mall Counter System📅 2025-07-14 12:35:50✅ System is working!
+--------------------
+Date: 14/7/2025
+Time: 12:39
+Phone Number: +919156034155
+Message: 🏬 Mall Customer Report📅 2025-07-14⏰ 11:00-12:00👥 0 people detected
+--------------------
+Date: 14/7/2025
+Time: 13:8
+Phone Number: +919156034155
+Message: 🧪 Test message from Mall Counter System📅 2025-07-14 13:08:27✅ System is working!
+--------------------
+Date: 19/7/2025
+Time: 18:40
+Phone Number: +919156034155
+Message: 🧪 Test message from Mall Counter System📅 2025-07-19 18:39:54✅ System is working!
+--------------------
+Date: 24/7/2025
+Time: 1:5
+Phone Number: +919156034155
+Message: 🏬 Mall Customer Report📅 2025-07-24⏰ 00:00-01:00👥 0 people detected
+--------------------
+Date: 26/7/2025
+Time: 0:11
+Phone Number: +919156034155
+Message: 🧪 Test message from Mall Counter System📅 2025-07-26 00:11:39✅ System is working!
+--------------------
